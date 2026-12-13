@@ -1,105 +1,40 @@
-# Hi there, I'm Nandini Goud 👋
+# Nandini Goud
 
-🎓 **B.Tech Computer Science Engineering**  
-📍 Indian Institute of Technology Tirupati
+**Computer Science and Engineering | Indian Institute of Technology Tirupati**
 
-💻 Passionate about **Software Engineering**, **Full-Stack Development**, **AI-assisted Software Engineering**, and **Data Structures & Algorithms**.
+I am a B.Tech undergraduate interested in software engineering, applied AI and full-stack development. My projects explore intelligent automation, software quality analysis, backend systems and computer architecture. I enjoy turning computer science concepts into practical software.
 
----
+[Portfolio](https://portfolio-jghj.vercel.app) · [LinkedIn](https://www.linkedin.com/in/nandini-goud-25b5b532a) · [Email](mailto:nandini.burrem2023@gmail.com)
 
-#  Featured Projects
+## Selected engineering projects
 
-### 🔹 AIDebtLens
-AI-assisted static analysis platform that detects **Technical Debt**, **Cognitive Debt**, and **AI-generated code** in GitHub repositories.
+| Project | Engineering focus | Technologies |
+| --- | --- | --- |
+| **[TaskPilot](https://github.com/BurremNandiniGoud/Taskpilot)** | LLM-powered Chrome extension for browser automation, with task-state management, structured action validation and human approval before sensitive steps. The live booking flow is not yet fully verified. | TypeScript, React, Chrome Extension APIs, Gemini, OpenAI |
+| **[VisionForge AI](https://github.com/karthikgoud24/visionforge-ai)** | Local AI media-processing studio that retrieves technical references, generates Python editing workflows and executes them in isolated Docker containers. | Python, FastAPI, Ollama, RAG, Docker |
+| **[SentinelAI](https://github.com/BurremNandiniGoud/SentinelAI)** | Hackathon project combining counterfeit-banknote image classification and explainable scam-message risk scoring in a unified dashboard. | Python, TensorFlow, scikit-learn, FastAPI, React |
+| **[AIDebtLens](https://github.com/BurremNandiniGoud/AIDebtLens)** · [Live demo](https://ai-debt-lens.vercel.app/) | Hybrid static analysis and AI-assisted estimation of technical debt, cognitive debt and AI-code likelihood. My contribution: cognitive debt and metrics design. | TypeScript, React, Supabase, Gemini |
+| **[RISC-V Pipeline Simulator](https://github.com/BurremNandiniGoud/riscv-pipeline-simulator)** | Five-stage processor simulation with hazard detection, forwarding, caches, virtual memory, trace replay and performance statistics. | Python, RISC-V |
+| **[ClearWay](https://github.com/BurremNandiniGoud/ClearWay)** | Multilingual mobile application for comparing regional rules and guidance. My contributions include structured India-specific data, translation integration and dynamic content loading with Firebase. | Dart, Flutter, Firebase |
 
-**Tech Stack:** React, TypeScript, Tailwind CSS, Node.js, Express.js, Supabase, PostgreSQL, GitHub API, Google Gemini
+Project descriptions summarize the documented systems; team contributions are credited in the respective repositories.
 
- **Live Demo:** https://ai-debt-lens.vercel.app/
+## Technical skills
 
----
+| Area | Technologies |
+| --- | --- |
+| Programming | C, C++, Python, Java, JavaScript, TypeScript |
+| Frontend | HTML, CSS, React, Tailwind CSS, Vite |
+| Backend and databases | Node.js, Express.js, REST APIs, MySQL, PostgreSQL, MongoDB, Supabase, Firebase |
+| Mobile development | Dart, Flutter |
+| Developer tools | Git, GitHub, VS Code, Linux |
 
-### 🔹 DanceBeat
-Interactive web platform featuring immersive 3D dance animations with a responsive full-stack architecture.
+**Additional technologies explored through projects:** FastAPI, Docker, Ollama, retrieval-augmented generation (RAG), TensorFlow, scikit-learn and OpenCV.
 
-**Tech Stack:** HTML, CSS, JavaScript, TypeScript, Tailwind CSS, Node.js, Express.js, MongoDB
+## Computer science interests
 
----
+Data structures and algorithms · Backend architecture · AI-assisted software engineering · Computer architecture
 
-### 🔹 ClearWay
-Mobile application comparing rules and regulations between India and the United States across multiple domains.
+I am interested in internship opportunities in software engineering, applied AI and full-stack development.
 
-**Tech Stack:** Flutter, Firebase
-
----
-
-##  My Toolbox
-
-###  Programming Languages
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java" />
-</p>
-
-###  Web Technologies
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite" />
-</p>
-
-###  Backend Engineering
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
-
-###  Data Technologies
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase" />
-</p>
-
-###  Platforms & Tools
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,firebase" />
-</p>
-
-# 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=BurremNandiniGoud&theme=tokyonight&show_icons=true&hide_border=true&count_private=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=BurremNandiniGoud&theme=tokyonight&hide_border=true&layout=compact)
-
----
-
-# 🔥 GitHub Streak
-
-![](https://streak-stats.demolab.com?user=BurremNandiniGoud&theme=tokyonight&hide_border=true)
-
----
-
-# 📈 Contribution Graph
-
-![](https://github-readme-activity-graph.vercel.app/graph?username=BurremNandiniGoud&theme=tokyo-night)
-
----
-
-# 🌱 Currently Learning
-
-- Advanced Data Structures & Algorithms
-- Git & GitHub
-- Backend Development
-- System Design
-- Software Engineering Best Practices
-
----
-
-
-## 📫 Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nandini-goud-25b5b532a)
-
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nandini.burrem2023@gmail.com)
-
----
-⭐ Thanks for visiting my profile!)
+[Explore all repositories](https://github.com/BurremNandiniGoud?tab=repositories)
