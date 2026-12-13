@@ -6,9 +6,9 @@
 
 Building intelligent applications, developer tools and practical software systems.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-1D4ED8?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-jghj.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1D4ED8?style=for-the-badge&logo=vercel&logoColor=white)](https://nandinigoud.vercel.app/##)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nandini-goud-25b5b532a)
-[![Email](https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nandini.burrem2023@gmail.com)
+[![Email](https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=nandini.burrem2023%40gmail.com)
 
 </div>
 
@@ -166,11 +166,9 @@ Git · GitHub · Linux · VS Code
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=BurremNandiniGoud&amp;theme=github-dark&amp;hide_border=true&amp;area=true"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=BurremNandiniGoud&amp;theme=github-light&amp;hide_border=true&amp;area=true"/>
-  <img width="100%" alt="Recent public GitHub contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=BurremNandiniGoud&amp;theme=github-dark&amp;hide_border=true&amp;area=true"/>
-</picture>
+<a href="https://github.com/BurremNandiniGoud#year-link-2026"><img width="100%" alt="Public GitHub contribution calendar" src="https://ghchart.rshah.org/2563eb/BurremNandiniGoud"/></a>
+
+[View native GitHub contribution activity](https://github.com/BurremNandiniGoud#contribution-graph) · [Email directly](mailto:nandini.burrem2023@gmail.com)
 
 [View all repositories](https://github.com/BurremNandiniGoud?tab=repositories)
 
