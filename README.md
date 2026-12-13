@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Nandini Goud — Software Engineering and Applied AI" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,55:1E3A5F,100:2563EB&height=165&section=header&text=Nandini%20Goud&fontSize=48&fontColor=FFFFFF&fontAlignY=43&desc=SOFTWARE%20ENGINEERING%20%20%7C%20%20APPLIED%20AI&descSize=15&descAlignY=72"/>
+<img width="100%" src="./assets/ai-name-banner.svg" alt="Nandini Goud — Software Engineering and Applied AI"/>
 
 ### Computer Science & Engineering · IIT Tirupati
 
